@@ -20,7 +20,7 @@ export default function CourseCard({ course, isFavorite, onToggleFavorite, onVie
         <img
           src={course.image}
           alt={course.title}
-          className="w-full h-full object-cover object-center"
+          className="w-full h-full object-cover object-[20%_center]"
         />
       </div>
 
