@@ -16,8 +16,12 @@ const levelColors = {
 export default function CourseCard({ course, isFavorite, onToggleFavorite, onViewDetails }: CourseCardProps) {
   return (
     <article className="bg-white border border-gray-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
-      <div className="h-48 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
-        <span className="text-4xl">📚</span>
+      <div className="h-48 bg-gray-100 overflow-hidden relative">
+        <img
+          src={course.image}
+          alt={course.title}
+          className="w-full h-full object-cover object-center"
+        />
       </div>
 
       <div className="p-5">
@@ -61,7 +65,7 @@ export default function CourseCard({ course, isFavorite, onToggleFavorite, onVie
 
         <div className="flex items-center justify-between pt-4 border-t border-gray-100">
           <div>
-            <p className="text-2xl font-bold text-gray-900">${course.price}</p>
+            <p className="text-2xl font-bold text-gray-900">{course.price.toLocaleString('en-US')} ₸</p>
             <p className="text-xs text-gray-500">{course.duration}</p>
           </div>
           <button

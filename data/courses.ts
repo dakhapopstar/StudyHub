@@ -9,10 +9,10 @@ export const courses: Course[] = [
     duration: '60 hours',
     level: 'Beginner',
     category: 'Development',
-    price: 89.99,
+    price: 45000,
     rating: 4.8,
     students: 125000,
-    image: '/images/web-dev.jpg',
+    image: '/i1.jpg',
     tags: ['HTML', 'CSS', 'JavaScript', 'React', 'Node.js']
   },
   {
@@ -23,10 +23,10 @@ export const courses: Course[] = [
     duration: '45 hours',
     level: 'Intermediate',
     category: 'Design',
-    price: 79.99,
+    price: 40000,
     rating: 4.7,
     students: 45000,
-    image: '/images/ui-ux.jpg',
+    image: '/i2.jpg',
     tags: ['Figma', 'Design', 'Prototyping', 'UX']
   },
   {
@@ -37,10 +37,10 @@ export const courses: Course[] = [
     duration: '50 hours',
     level: 'Beginner',
     category: 'Data Science',
-    price: 94.99,
+    price: 47500,
     rating: 4.9,
     students: 89000,
-    image: '/images/python-data.jpg',
+    image: '/i3.jpg',
     tags: ['Python', 'Data Science', 'Pandas', 'NumPy']
   },
   {
@@ -51,10 +51,10 @@ export const courses: Course[] = [
     duration: '35 hours',
     level: 'Intermediate',
     category: 'Marketing',
-    price: 69.99,
+    price: 35000,
     rating: 4.6,
     students: 32000,
-    image: '/images/digital-marketing.jpg',
+    image: '/i4.jpg',
     tags: ['SEO', 'Social Media', 'Analytics', 'Marketing']
   },
   {
@@ -65,10 +65,10 @@ export const courses: Course[] = [
     duration: '40 hours',
     level: 'Advanced',
     category: 'Development',
-    price: 129.99,
+    price: 65000,
     rating: 4.9,
     students: 28000,
-    image: '/images/advanced-react.jpg',
+    image: '/i5.jpg',
     tags: ['React', 'JavaScript', 'Hooks', 'Performance']
   },
   {
@@ -79,10 +79,10 @@ export const courses: Course[] = [
     duration: '30 hours',
     level: 'Beginner',
     category: 'Business',
-    price: 59.99,
+    price: 30000,
     rating: 4.5,
     students: 41000,
-    image: '/images/business-analytics.jpg',
+    image: '/i6.jpg',
     tags: ['Excel', 'SQL', 'Analytics', 'Business']
   },
   {
@@ -93,10 +93,10 @@ export const courses: Course[] = [
     duration: '55 hours',
     level: 'Advanced',
     category: 'Data Science',
-    price: 149.99,
+    price: 75000,
     rating: 4.8,
     students: 76000,
-    image: '/images/machine-learning.jpg',
+    image: '/i7.jpg',
     tags: ['Machine Learning', 'Python', 'AI', 'Data']
   },
   {
@@ -107,10 +107,10 @@ export const courses: Course[] = [
     duration: '25 hours',
     level: 'Intermediate',
     category: 'Design',
-    price: 74.99,
+    price: 37500,
     rating: 4.7,
     students: 19000,
-    image: '/images/brand-design.jpg',
+    image: '/i8.jpg',
     tags: ['Branding', 'Logo Design', 'Illustrator', 'Identity']
   },
   {
@@ -121,10 +121,10 @@ export const courses: Course[] = [
     duration: '48 hours',
     level: 'Intermediate',
     category: 'Development',
-    price: 99.99,
+    price: 50000,
     rating: 4.8,
     students: 35000,
-    image: '/images/nextjs.jpg',
+    image: '/i9.jpg',
     tags: ['Next.js', 'TypeScript', 'Full Stack', 'Vercel']
   },
   {
@@ -135,10 +135,10 @@ export const courses: Course[] = [
     duration: '38 hours',
     level: 'Beginner',
     category: 'Marketing',
-    price: 84.99,
+    price: 42500,
     rating: 4.6,
     students: 56000,
-    image: '/images/seo.jpg',
+    image: '/i10.jpg',
     tags: ['SEO', 'Google', 'Traffic', 'Optimization']
   }
 ];

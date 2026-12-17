@@ -1,32 +1,26 @@
 export default function BenefitsSection() {
   const benefits = [
     {
-      icon: '🎓',
       title: 'Expert Instructors',
       description: 'Learn from industry professionals with years of real-world experience.',
     },
     {
-      icon: '⏰',
       title: 'Learn at Your Own Pace',
       description: 'Access courses anytime, anywhere with lifetime access to all materials.',
     },
     {
-      icon: '💼',
       title: 'Career Advancement',
       description: 'Gain skills that employers value and boost your career prospects.',
     },
     {
-      icon: '📱',
       title: 'Mobile Learning',
       description: 'Study on any device with our responsive platform and mobile app.',
     },
     {
-      icon: '🏆',
       title: 'Certificates',
       description: 'Earn recognized certificates upon completion of courses.',
     },
     {
-      icon: '💬',
       title: 'Community Support',
       description: 'Join a community of learners and get help when you need it.',
     },
@@ -48,7 +42,6 @@ export default function BenefitsSection() {
               key={index}
               className="text-center p-6 rounded-xl border border-gray-100 hover:border-blue-200 hover:shadow-lg transition-all"
             >
-              <div className="text-5xl mb-4">{benefit.icon}</div>
               <h3 className="text-xl font-semibold text-gray-900 mb-3">{benefit.title}</h3>
               <p className="text-gray-600">{benefit.description}</p>
             </div>

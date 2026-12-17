@@ -84,7 +84,7 @@ export default function CourseDetailsPanel({ course, onClose }: CourseDetailsPan
 
           <div className="flex items-center justify-between pt-6 border-t border-gray-200">
             <div>
-              <p className="text-3xl font-bold text-gray-900">${course.price}</p>
+              <p className="text-3xl font-bold text-gray-900">{course.price.toLocaleString('en-US')} ₸</p>
             </div>
             <button className="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2">
               Enroll Now

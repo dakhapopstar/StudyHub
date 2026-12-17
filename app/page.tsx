@@ -65,7 +65,7 @@ export default function Home() {
               </p>
             </div>
 
-            <div className="flex flex-col lg:flex-row gap-6 mb-8">
+            <div className="flex flex-row gap-4 mb-8 items-end">
               <SearchBar searchTerm={searchTerm} onSearchChange={setSearchTerm} />
               <FilterControls
                 selectedCategory={selectedCategory}
